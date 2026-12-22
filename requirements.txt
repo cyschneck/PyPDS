@@ -1,5 +1,5 @@
 ## The following requirements were added by pip --freeze:
 PIL==1.1.7
-docutils==0.7
+docutils==0.23.1
 restview==1.2.2
 wsgiref==0.1.2
